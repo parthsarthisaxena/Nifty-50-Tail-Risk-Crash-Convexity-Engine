@@ -52,7 +52,7 @@ A single `+95.33%` year in 2020 drives a large share of the standalone strategy'
 
 **Takeaway:** `Cap30_Trail35%` is a **tail-hedge engine, not an all-weather alpha strategy.** In ordinary markets, it sacrifices ~1.5%–1.8%/yr of T-bill yield (with `-3.90%` Max DD) to stay long crisis convexity.
 
-![Equity Curve and Drawdown](nifty_cap30_trail35_bps_overlay.png)
+![Equity Curve and Drawdown]
 
 ---
 
@@ -84,4 +84,3 @@ To stress-test whether the edge is structural or curve-fit, the base `OTM5_Buf1`
 
 ```bash
 pip install numpy pandas matplotlib yfinance
-python woww.py
